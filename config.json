@@ -4,7 +4,7 @@
     "enabled": true,
 
     "appOpenEnabled": true,
-    "appOpenOnResume": false,
+    "appOpenOnResume": true,
     "bannerEnabled": true,
     "mrecEnabled": true,
     "interstitialEnabled": true,
