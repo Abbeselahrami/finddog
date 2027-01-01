@@ -4,7 +4,7 @@
     "enabled": true,
 
     "appOpenEnabled": true,
-    "appOpenOnResume": true,
+    "appOpenOnResume": false,
     "bannerEnabled": true,
     "mrecEnabled": true,
     "interstitialEnabled": true,
@@ -21,6 +21,6 @@
     "interstitialOnBack": true,
     "interstitialOnGameOver": true,
 
-    "minSecondsBetweenInterstitials": 15
+    "minSecondsBetweenInterstitials": 30
   }
 }
