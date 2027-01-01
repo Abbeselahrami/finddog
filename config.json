@@ -21,6 +21,6 @@
     "interstitialOnBack": true,
     "interstitialOnGameOver": true,
 
-    "minSecondsBetweenInterstitials": 15
+    "minSecondsBetweenInterstitials": 10
   }
 }
